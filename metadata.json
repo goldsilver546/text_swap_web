@@ -1,0 +1,6 @@
+{
+  "name": "TextSwap",
+  "description": "AI font detection and natural text replacement for posters, menus, flyers, ads, and your own marketing materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
